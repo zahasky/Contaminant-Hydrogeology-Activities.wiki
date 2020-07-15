@@ -1,7 +1,7 @@
 Welcome to the Contaminant-Hydrogeology-Modeling-Activities wiki page. This page provides and overview and table of contents for the different activities covered in class. These activities have been written and organized to make them a learning resource for people interested in learning more about quantitatively describing contaminant transport even if you are not taking the GEOSCI/GEOENG 629 at the University of Wisconsin-Madison.
 
 ## Table of Contents
-1. Introduction to Python
+1. 
 2. Conservative solute transport analytical solutions
 3. Conservative solute transport FloPy modeling
 4. Reactive transport FloPy modeling
