@@ -1,0 +1,1 @@
+Some stuff in a sidebar. How does this look?
