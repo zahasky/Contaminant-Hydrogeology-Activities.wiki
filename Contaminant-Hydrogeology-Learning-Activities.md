@@ -26,3 +26,6 @@ Welcome to the Contaminant-Hydrogeology-Modeling-Activities wiki page. This page
 1. Multiphase flow properties
 2. Multiphase flow modeling
    * Conservative transport during unsaturated flow
+### Contaminant remediation module
+1. Limits of pumping in heterogeneous aquifers
+2. PFAS immobilization with sorptive barrier
