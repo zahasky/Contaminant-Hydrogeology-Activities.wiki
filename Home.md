@@ -1,1 +1,1 @@
-Welcome to the Contaminant-Hydrogeology-Modeling-Activities wiki!
+Welcome to the Contaminant-Hydrogeology-Modeling-Activities wiki page. This page provides and overview and table of contents for the different activities covered in class. These activities have been written and organized to make them a learning resource for people not taking the GEOSCI/GEOENG 629 at UW-Madison.
