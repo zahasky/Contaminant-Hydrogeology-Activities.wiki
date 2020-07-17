@@ -2,8 +2,8 @@ Welcome to the Contaminant-Hydrogeology-Modeling-Activities wiki page. This page
 
 # Table of Contents
 ### Introduction
-   * [Getting started](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/MODFLOW%2C%20Python%2C%20and%20FloPy%20Setup.ipynb) This notebook provides links to install Python, MODFLOW, and set up FloPy.
-   *[Introduction to Python](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/Python%20Introduction%20for%20629.ipynb)- This notebook will introduce Python syntax and basic operations required to solve problems, build models, and plot results.
+   * [Getting started](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/MODFLOW%2C%20Python%2C%20and%20FloPy%20Setup.ipynb)- This notebook provides links to install Python, MODFLOW, and set up FloPy.
+   * [Introduction to Python](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/Python%20Introduction%20for%20629.ipynb)- This notebook will introduce Python syntax and basic operations required to solve problems, build models, and plot results.
 ### Conservative solute transport module
 1. Conservative solute transport analytical solutions
    * [Diffusion](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/Diffusion%20Analytical%20Demo.ipynb)
