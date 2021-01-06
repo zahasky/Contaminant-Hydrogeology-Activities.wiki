@@ -7,25 +7,27 @@ Welcome to the Contaminant-Hydrogeology-Modeling-Activities wiki page. This page
 ### Conservative solute transport module
 1. Conservative solute transport analytical solutions
    * [Diffusion](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/Diffusion%20Analytical%20Demo.ipynb)
-   * [Dispersion and the impact of boundary conditions](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/Dispersion%20Analytical%20Demo.ipynb)
-   * [Superposition of analytical solutions](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/Superposition%20of%20Analytical%20Solutions.ipynb)
+   * [Dispersion and superposition of analytical solutions](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/Dispersion%20Analytical%20Demo.ipynb)
+   * [Introduction to moment analysis](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/Intro%20to%20Moment%20Analysis.ipynb)
 2. Conservative solute transport FloPy modeling
-   * [Building the first model in FloPy](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/FloPy%20Introduction.ipynb)
+   * [Building the first model in FloPy](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/FloPy%20Introduction.ipynb)
    * [Building a model into a Python function](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/FloPy%201D%20Function.ipynb)
-   * [Two-dimensional model to illustrate macrodispersion](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/FloPy%202D%20Macrodispersion%20Illustration.ipynb)
-3. Moment analysis
+   * [Two-dimensional model to illustrate macrodispersion](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/FloPy%202D%20Macrodispersion%20Illustration.ipynb)
+
 ### Reactive transport module
-1. Equilibrium model functions
-2. Reactive transport analytical solutions
-3. Reactive transport FloPy models
-   * [Sorption reaction model](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/FloPy%201D%20Reactions.ipynb)
-   * [Kinetic reaction model](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/FloPy%201D%20Reactions.ipynb)
-4. Applied models 
-   * PFAS tranport
+   * [Sorption isotherm functions and plots](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/Sorption%20Isotherms.ipynb)
+   * [Reactive transport analytical solutions](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/First%20Order%20Reactions.ipynb)
+   * [Reactive transport FloPy model](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/FloPy%201D%20Reactions.ipynb)
+
 ### Multiphase contaminant hydrogeology module
 1. Multiphase flow properties
 2. Multiphase flow modeling
    * Conservative transport during unsaturated flow
+
+### Colloid contaminant hydrogeology module
+1. Colloid filtration theory functions
+2. [Impact of heterogeneous microzones on bulk transport behavior](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/FloPy%20Anaerobic%20Microzones.ipynb)
+
 ### Contaminant remediation module
 1. Limits of pumping in heterogeneous aquifers
 2. PFAS immobilization with sorptive barrier
