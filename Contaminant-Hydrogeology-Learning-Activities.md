@@ -11,7 +11,7 @@ Welcome to the Contaminant Hydrogeology Modeling Activities wiki page. This page
    * [Introduction to moment analysis](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/Intro%20to%20Moment%20Analysis.ipynb)
 2. Conservative solute transport FloPy modeling
    * [Building the first model in FloPy](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/FloPy%20Introduction.ipynb)
-   * [Building a model into a Python function](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/FloPy%201D%20Function.ipynb)
+   * [Building a FloPy model into a Python function](https://github.com/zahasky/Contaminant-Hydrogeology-Modeling-Activities/blob/master/FloPy%201D%20Function.ipynb)
    * [Two-dimensional model to illustrate macrodispersion](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/FloPy%202D%20Macrodispersion%20Illustration.ipynb)
 
 ### Reactive transport module
