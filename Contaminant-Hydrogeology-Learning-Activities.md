@@ -20,9 +20,8 @@ Welcome to the Contaminant-Hydrogeology-Modeling-Activities wiki page. This page
 3. [Reactive transport FloPy model](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/FloPy%201D%20Reactions.ipynb)
 
 ### Multiphase contaminant hydrogeology module
-1. Multiphase flow properties
-2. Multiphase flow modeling
-   * Conservative transport during unsaturated flow
+1. [Capillary pressure functions](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/Capillary%20Pressure%20Curves.ipynb)
+2. [Relative permeability functions and relationships to capillary pressure](https://github.com/zahasky/Contaminant-Hydrogeology-Activities/blob/master/Relative%20Permeability%20Curves.ipynb)
 
 ### Colloid contaminant hydrogeology module
 1. Colloid filtration theory functions
